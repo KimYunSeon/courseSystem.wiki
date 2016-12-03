@@ -1,10 +1,10 @@
 # CourseSystem
 
 ## <구성코드>
-kr.ac.course.controller(pakage) - CourseController</br>
-                                - HomeController</br>
-kr.ad.course.dao(pakage) - SubjectDAO
+1. kr.ac.course.controller(pakage) - CourseController
+                                - HomeController
+2. kr.ad.course.dao(pakage) - SubjectDAO
                          - SubjectMapper
-kr.ac.course.model(pakage) - Subject
+3. kr.ac.course.model(pakage) - Subject
                            - Sum
-kr.ac.course.service(pakage) - SubjectService 
+4. kr.ac.course.service(pakage) - SubjectService 
