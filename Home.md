@@ -1,10 +1,21 @@
 # CourseSystem
 
-## <구성코드>
-1. kr.ac.course.controller(pakage) - CourseController
-                                - HomeController
-2. kr.ad.course.dao(pakage) - SubjectDAO
-                         - SubjectMapper
-3. kr.ac.course.model(pakage) - Subject
-                           - Sum
+## <구성>
+1. kr.ac.course.controller(pakage) - CourseController, HomeController
+2. kr.ad.course.dao(pakage) - SubjectDAO, SubjectMapper
+3. kr.ac.course.model(pakage) - Subject, Sum
 4. kr.ac.course.service(pakage) - SubjectService 
+
+## <간단한 동작 설명>
+메인 화면에서  1 학기별 이수 학점 조회, 2 이수 구분별 학점 조회, 3 수강 신청하기, 4 수강 신청 조회 메뉴 중 하나를 선택할 
+수 있습니다.
+### 1. 학기별 이수 학점 조회
+학기별로 수강했던 과목들의 정보를 볼 수 있는 링크가 있어 링크를 클릭 시 정보를 조회할 수 있습니다.
+또한, 메인화면으로 돌아가는 링크가 존재합니다.
+### 2. 이수 구분별 학점 조회
+이수했던 과목의 구분 별로 얼마나 수강했는지 총 학점들을 조회할 수 있습니다.
+또한, 메인화면으로 돌아가는 링크가 존재합니다.
+### 3. 수강 신청하기
+2017년 1학기를 미리 수강신청 할 수 있습니다. 년도와 학기는 정해져 있기 때문에 사용자로부터 입력을 받지 않고 교과코드, 교과목명, 구분, 학점만을 입력 받습니다. 이 중 교과코드, 교과목명, 구분을 입력하지 않을 시에는 입력하라는 문구가 생성되고 이전에 입력했던 값을 그대로 입력창에 두어 사용자가 편리하게 입력할 수 있도록 하였습니다. 다 입력하였을 경우 수강신청 입력 성공이라는 화면이 생성되고 메인화면, 수강신청 조회 메뉴 화면으로 갈 수 있는 링크가 존재합니다. 
+### 4. 수강신청 조회
+3. 수강 신청하기에서 수강신청을 했던 과목들의 정보를 조회할 수 있습니다.  
